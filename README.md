@@ -2,6 +2,7 @@
 A practical, 5-layer visual breakdown of TCP/IP, DNS caching, NAT port forwarding, WireGuard VPNs, Nginx reverse proxies, and CLI debugging (dig, traceroute, lsof, curl, openssl).
 
 Ever upgraded to a gigabit internet plan, booted up a live call or game across the globe, and wondered: "Why is my connection still lagging?" Or maybe you launched your first web app, tested it on localhost, and immediately hit a wall of "Connection Refused" or "Timed Out" errors when trying to share it with friends.
+
 [FULL VIDEO](https://taskilytech.com/movie/landing/give-me-100-minutes-to-master-computer-networking-3d-animated)
 
 Most networking tutorials throw a wall of acronyms at you—DNS, TCP, NAT, BGP, QUIC, TLS—and expect you to memorize them. That approach fails fast. Instead, let’s answer the real-world headaches you actually face by tracing one real request across the 5-layer internet architecture.
